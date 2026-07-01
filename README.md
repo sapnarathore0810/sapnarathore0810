@@ -150,7 +150,7 @@ Personalized Autism Support & Activity Recommendation System.
 # 📫 Connect With Me
 
 - 📧 **Email:** sapnarathore47226@gmail.com
-- 💼 **LinkedIn:** https://linkedin.com/in/your-linkedin
+- 💼 **LinkedIn:** www.linkedin.com/in/sapna-rathore
 - 💻 **GitHub:** https://github.com/sapnarathore0810
 
 ---
