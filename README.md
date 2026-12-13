@@ -1,160 +1,168 @@
-# Hi there, I'm Sapna Rathore 👋
+# Hi there, I'm Sapna Rathore! 👋
 
-##  AI & ML Enthusiast | Data Science Student
+### AI/ML Engineer | Data Science Enthusiast | Generative AI Explorer
 
-🎓 B.E. in Artificial Intelligence & Data Science (2023–2027)
+🎓 **B.E. in Artificial Intelligence & Data Science (2023–2027)**  
+📍 Navi Mumbai, India  
+📊 **CGPA: 9.78**
 
-📍 Navi Mumbai, India
+I am a final-year Artificial Intelligence and Data Science undergraduate passionate about building intelligent applications and solving real-world problems using Machine Learning, Deep Learning, and Generative AI.
 
-💡 Passionate about building intelligent systems using Machine Learning, Deep Learning, Data Science, and Generative AI.
-
-I enjoy solving real-world problems through data, developing AI applications, and continuously exploring new technologies.
-
----
-
-# 👩‍💻 About Me
-
-- 🎓 AI & Data Science Undergraduate (CGPA: 9.1)
-- 🤖 AI/ML Intern at SUPRATECH AI Innovation & Software Solution
-- 📊 Interested in Machine Learning, Deep Learning & Data Analytics
-- 🧠 Currently learning PyTorch, NLP, LLMs and Advanced Deep Learning
-- 🌱 Always building projects and improving my problem-solving skills
-- 🎯 Aspiring AI Engineer
+I enjoy turning ideas into working projects, experimenting with AI technologies, and writing code that creates meaningful solutions.
 
 ---
 
-# 🛠️ Tech Stack
+## 👩‍💻 About Me
 
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Machine Learning & AI
-
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv)
-
-### Data Science
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-
-### Databases & Tools
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab)
+- 🎓 Final-year AI & Data Science undergraduate at Terna Engineering College.
+- 🤖 AI/ML Intern at Trigyn Technologies.
+- 💻 Previously worked as an AI/ML Intern at SUPRATECH AI Innovation & Software Solution.
+- 🧠 Interested in Machine Learning, Deep Learning, NLP, LLMs and AI Agents.
+- 🔍 Exploring RAG systems, semantic search, vector databases and intelligent automation.
+- 🚀 Focused on building practical AI applications and strengthening my development skills.
+- 🎯 Aspiring AI Engineer.
 
 ---
 
-# 📚 Currently Learning
+## 🛠️ Technical Skills
 
-- Deep Learning
+**Programming Languages**
+ 
+`Python` `SQL` `JavaScript` `HTML` `CSS`
+
+**Machine Learning & AI**
+
+`Scikit-learn` `TensorFlow` `PyTorch` `OpenCV` `Machine Learning` `Deep Learning`
+
+**Data Science & Analytics**
+
+`NumPy` `Pandas` `Matplotlib` `Seaborn`
+
+**Generative AI & NLP**
+
+`LLMs` `RAG` `Prompt Engineering` `Embeddings` `FAISS` `ChromaDB` `Hugging Face`
+
+**Databases & Development Tools**
+
+`MySQL` `PostgreSQL` `Git` `GitHub` `Streamlit` `Jupyter Notebook` `Google Colab`
+
+---
+
+## 🚀 Featured Projects
+
+### 1. SearchX – Enterprise RAG System
+An intelligent document question-answering system that helps users retrieve accurate information from uploaded documents.
+
+- PDF parsing and smart chunking.
+- Semantic search and BM25-based retrieval.
+- Hybrid search with Reciprocal Rank Fusion (RRF).
+- Vector database integration using ChromaDB.
+- Reranking for improved retrieval accuracy.
+- LLM-powered contextual responses.
+
+**Technologies:** Python, LangChain, ChromaDB, FAISS, Embeddings, RAG, Groq, LLMs.
+
+### 2. EcoWear – AI-Powered Sustainable Fashion Platform
+An AI-powered circular fashion platform promoting sustainable clothing practices.
+
+- AI-based clothing detection and extraction.
+- Personalized digital wardrobe.
+- Weather and occasion-based outfit recommendations.
+- Clothing exchange, resale and donation.
+- Sustainability impact tracking.
+
+**Technologies:** Python, YOLO, OpenCV, Machine Learning, AI.
+
+### 3. NexML – Automated Machine Learning Platform
+An end-to-end AutoML platform that automates the machine learning workflow.
+
+- Automated data preprocessing.
+- Feature engineering.
+- Model training and comparison.
+- Hyperparameter tuning.
+- Best model selection.
+- Predictions and model downloads.
+
+**Technologies:** Python, Scikit-learn, Pandas, NumPy, Streamlit.
+
+### 4. AI-Powered Medical Diagnosis System
+A machine learning-based healthcare application for disease risk prediction.
+
+- Diabetes prediction.
+- Blood pressure prediction.
+- Lung disease prediction.
+- Data preprocessing and model evaluation.
+- Interactive user interface.
+
+**Technologies:** Python, Machine Learning, Scikit-learn, Streamlit.
+
+### 5. AutiGuide – Personalized Autism Support System
+A personalized recommendation platform designed to support activity recommendations and progress tracking.
+
+- Personalized activity recommendations.
+- Behavioral data analysis.
+- Progress tracking.
+- Visual analytics.
+- Machine learning recommendation engine.
+
+**Technologies:** Python, Machine Learning, Data Science.
+
+---
+
+## 💼 Professional Experience
+
+**AI Intern | Trigyn Technologies**  
+August 2026 – October 2026
+
+- Worked on an AI-powered recruiter screening system.
+- Developed resume and job description matching workflows.
+- Worked with semantic search, embeddings and FAISS.
+- Explored LLM integration and candidate ranking.
+- Improved AI pipeline performance and testing.
+
+**AI/ML Intern | SUPRATECH AI Innovation & Software Solution**  
+March 2026 – April 2026
+
+- Built machine learning models.
+- Performed data cleaning and exploratory data analysis.
+- Worked on model evaluation and performance improvement.
+- Used Python and Scikit-learn.
+
+---
+
+## 📚 Currently Exploring
+
+- Deep Learning and Neural Networks
 - PyTorch
-- Neural Networks
-- NLP
+- Natural Language Processing (NLP)
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
-- AI Agents
+- AI Agents and Intelligent Automation
+- Full-Stack Development
 
 ---
 
-# 🚀 Featured Projects
+## 📊 GitHub Statistics
 
-## 🤖 NexML – Automated Machine Learning Platform
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sapnarathore0810&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sapnarathore0810&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
-An end-to-end AutoML platform that automates:
-
-- Data Preprocessing
-- Feature Engineering
-- Model Training
-- Hyperparameter Tuning
-- Model Comparison
-- Best Model Selection
-- Prediction & Model Download
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sapnarathore0810&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-## 🏥 AI-Powered Medical Diagnosis System
-
-Healthcare application for disease risk prediction.
-
-### Features
-
-- Diabetes Prediction
-- Blood Pressure Prediction
-- Lung Disease Prediction
-- Data Preprocessing
-- Model Evaluation
-- Interactive Interface
-
----
-
-## 🧩 AutiGuide
-
-Personalized Autism Support & Activity Recommendation System.
-
-### Features
-
-- Personalized Recommendations
-- Behavioral Data Analysis
-- Progress Tracking
-- Visual Analytics
-- Machine Learning Recommendation Engine
-
----
-
-# 💼 Experience
-
-### AI/ML Intern
-
-**SUPRATECH AI Innovation & Software Solution**
-
-- Built Machine Learning models
-- Performed Data Cleaning & EDA
-- Improved Model Performance
-- Worked with Python & Scikit-Learn
-
----
-
-
-
-# 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sapnarathore0810&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sapnarathore0810&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=sapnarathore0810&theme=tokyonight)
-
----
-
-# 🌟 Career Objective
-
-> Aspiring AI Engineer passionate about building intelligent, scalable, and impactful AI solutions through Machine Learning, Deep Learning, Data Science, and Generative AI.
-
----
-
-# 📫 Connect With Me
+## 🤝 Let's Connect!
 
 - 📧 **Email:** sapnarathore47226@gmail.com
-- 💼 **LinkedIn:** www.linkedin.com/in/sapna-rathore
-- 💻 **GitHub:** https://github.com/sapnarathore0810
+- 💼 **LinkedIn:** [Sapna Rathore](https://www.linkedin.com/in/sapna-rathore)
+- 💻 **GitHub:** [sapnarathore0810](https://github.com/sapnarathore0810)
 
 ---
 
-## ⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile!
 
-*"Building AI solutions, one project and one commit at a time."*
+*"Building intelligent solutions, one project and one commit at a time."*
