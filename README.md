@@ -1,19 +1,27 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=Sapna%20Rathore&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descSize=16&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,40:312E81,75:2563EB,100:06B6D4&text=Hi,%20I'm%20Sapna%20Rathore&fontColor=ffffff&fontSize=38&fontAlignY=38&animation=fadeIn"/>
 
-<a href="https://github.com/sapnarathore0810">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Aspiring+AI%2FML+Engineer;Artificial+Intelligence+%26+Data+Science;Building+Intelligent+Real-World+Applications;Computer+Vision+%7C+NLP+%7C+Generative+AI;Exploring+LLMs+%7C+RAG+%7C+AI+Agents" alt="Typing SVG" />
-</a>
+### Aspiring AI Engineer · Building Intelligent Systems
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Artificial+Intelligence+%26+Data+Science;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+NLP;LLMs+%E2%80%A2+RAG+%E2%80%A2+Agentic+AI;Computer+Vision+%26+Document+Intelligence;Learning.+Experimenting.+Building." alt="Typing animation"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sapna-rathore)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sapnarathore47226@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sapnarathore0810)
+<a href="https://www.linkedin.com/in/sapna-rathore">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:sapnarathore47226@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/sapnarathore0810">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=sapnarathore0810&label=Profile%20Views&color=0ea5e9&style=flat-square)
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sapnarathore0810&label=Profile+Views&color=6366f1&style=flat-square"/>
 
 </div>
 
@@ -21,258 +29,321 @@
 
 ## 👩‍💻 About Me
 
-I'm **Sapna Rathore**, a final-year Artificial Intelligence and Data Science engineering student passionate about building intelligent systems that solve meaningful real-world problems.
+I'm a final-year **Artificial Intelligence & Data Science** undergraduate passionate about building intelligent applications that solve real-world problems.
 
-My interests lie at the intersection of **Machine Learning, Computer Vision, Natural Language Processing and Generative AI**.
+My interests span **Machine Learning, Generative AI, Computer Vision, NLP and Agentic Systems**. I enjoy developing end-to-end AI pipelines, experimenting with emerging technologies and transforming ideas into meaningful applications.
 
-I enjoy exploring the complete AI development lifecycle — from understanding a problem and working with data to building intelligent pipelines, evaluating their performance and developing usable applications.
-
-- 🎓 B.E. in Artificial Intelligence & Data Science (2023–2027)
-- 🏫 Terna Engineering College
-- 📊 CGPA: **9.78**
-- 📍 Navi Mumbai, India
-- 💼 Former AI Intern at Trigyn Technologies
-- 🤖 Former AI/ML Intern at SUPRATECH AI Innovation & Software Solution
-- 🚀 Building practical, end-to-end AI applications
-- 🎯 Aspiring AI/ML Engineer
+🎓 B.E. Artificial Intelligence & Data Science (2023–2027)  
+🏫 Terna Engineering College  
+📊 CGPA: **9.78**  
+📍 Navi Mumbai, India  
+💼 Former AI Intern at Trigyn Technologies  
+🤖 Former AI/ML Intern at SUPRATECH AI Innovation & Software Solution  
 
 ---
 
-## 🧠 Areas of Interest
-
-| Domain | Focus Areas |
-| :--- | :--- |
-| 🤖 Artificial Intelligence | Intelligent systems, explainable AI, automation |
-| 📈 Machine Learning | Classification, regression, predictive analytics |
-| 🧬 Deep Learning | Neural networks, computer vision, representation learning |
-| 👁️ Computer Vision | OCR, image preprocessing, object detection |
-| 📝 NLP | Information extraction, semantic search, text processing |
-| ✨ Generative AI | LLMs, RAG, embeddings, prompt engineering |
-| ⚙️ AI Engineering | AI pipelines, evaluation, integration, reproducibility |
-| 📊 Data Science | Data analysis, visualisation, experimentation |
-
----
-
-## 🚀 Featured AI Projects
-
-### 📄 Unfold — Intelligent Document Processing Platform
-
-**Computer Vision • OCR • NLP • AI Engineering**
-
-An intelligent document processing platform that transforms unstructured PDFs and scanned documents into structured, validated and exportable information.
-
-- Adaptive PDF and OCR processing pipeline
-- Computer vision-based image preprocessing
-- Explainable document classification
-- Structured information extraction
-- Layout-aware invoice table reconstruction
-- Word-level OCR confidence and bounding-box visualisation
-- Human-in-the-loop review and financial validation
-- Evaluation using 50 synthetic labelled documents
-
-**Tech Stack:** Python, OpenCV, Tesseract OCR, PyMuPDF, NumPy, FastAPI, SQLite, React.
-
-[![Repository](https://img.shields.io/badge/Explore-Unfold-142B24?style=for-the-badge&logo=github)](https://github.com/sapnarathore0810/Unfold)
-
----
-
-### 🔍 SearchX — Enterprise RAG System
-
-**Generative AI • LLMs • Information Retrieval**
-
-An AI-powered document assistant that enables intelligent question answering over PDF documents using advanced retrieval techniques.
-
-- PDF parsing and intelligent chunking
-- Semantic search and BM25 retrieval
-- Hybrid retrieval with Reciprocal Rank Fusion
-- Cross-encoder reranking
-- Page-specific retrieval
-- LLM-generated contextual answers
-- Source citations and conversation history
-
-**Tech Stack:** Python, ChromaDB, Sentence Transformers, BM25, BGE Embeddings, Groq, LLMs, Flask.
-
-[![Repository](https://img.shields.io/badge/Explore-SearchX-2563EB?style=for-the-badge&logo=github)](https://github.com/sapnarathore0810/SearchX)
-
----
-
-### 🏙️ CivicEcho — Public Service Intelligence Platform
-
-**Supervised Machine Learning • Predictive Analytics • Data Science**
-
-An intelligent public service analytics platform that applies supervised machine learning to complaint management and resolution analysis.
-
-- Complaint resolution time prediction
-- Delay probability estimation
-- Complaint recurrence risk prediction
-- Regression and classification workflows
-- Data preprocessing and feature engineering
-- Predictive insights for public service management
-
-**Core Concepts:** Supervised Learning, Regression, Classification, Predictive Modelling and Data Analytics.
-
-[![Repository](https://img.shields.io/badge/Explore-CivicEcho-0891B2?style=for-the-badge&logo=github)](https://github.com/sapnarathore0810/CivicEcho)
-
----
-
-### ⚡ NexML — Automated Machine Learning Platform
-
-**AutoML • Model Evaluation • Data Science**
-
-An end-to-end platform designed to automate important stages of the machine learning development workflow.
-
-- Automated data preprocessing
-- Feature engineering
-- Multiple model training and comparison
-- Hyperparameter tuning
-- Model evaluation and selection
-- Predictions and model downloads
-
-**Tech Stack:** Python, Scikit-learn, Pandas, NumPy, Streamlit.
-
----
-
-### 🌱 EcoWear — AI-Powered Sustainable Fashion Platform
-
-**Computer Vision • Object Detection • Recommendations**
-
-An AI-powered circular fashion platform designed to encourage sustainable clothing practices.
-
-- AI-based clothing detection and extraction
-- Personalised digital wardrobe
-- Weather and occasion-based recommendations
-- Clothing exchange, resale and donation
-- Sustainability impact tracking
-
-**Tech Stack:** Python, YOLO, OpenCV, Machine Learning.
-
----
-
-### 🏥 AI-Powered Medical Diagnosis System
-
-**Machine Learning • Healthcare Analytics**
-
-An educational machine learning application exploring disease risk prediction through supervised learning.
-
-- Diabetes risk prediction
-- Blood pressure prediction
-- Lung disease prediction
-- Data preprocessing and model evaluation
-- Interactive prediction interface
-
-**Tech Stack:** Python, Scikit-learn, Pandas, Machine Learning, Streamlit.
-
----
-
-### 💙 AutiGuide — Personalised Autism Support System
-
-**Recommendation Systems • Data Analytics**
-
-A recommendation platform designed to support personalised activity suggestions and progress tracking.
-
-- Personalised activity recommendations
-- Behavioural data analysis
-- Progress tracking
-- Visual analytics
-- Machine learning-based recommendations
-
-**Tech Stack:** Python, Machine Learning, Data Science.
-
----
-
-## 🛠️ Technical Skills
+## 🧠 My AI Interests
 
 <div align="center">
 
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Artificial Intelligence & Machine Learning
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111827?style=for-the-badge)
-
-### Generative AI & NLP
-
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-0891B2?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FFB000?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-1D4ED8?style=for-the-badge)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-![Tesseract OCR](https://img.shields.io/badge/Tesseract-OCR-334155?style=for-the-badge)
-
-### Data Science & Analytics
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-5B8FA8?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### Frameworks & Databases
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-1E40AF?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6D28D9?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-0891B2?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-4338CA?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-0D9488?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-0369A1?style=for-the-badge)
 
 </div>
 
 ---
 
-## 💼 Professional Experience
+## 🚀 Featured Projects
 
-### AI Intern — Trigyn Technologies
+<table>
+<tr>
 
-**August 2026 – October 2026**
+<td width="50%" valign="top">
 
-- Worked on an AI-powered recruiter screening system.
-- Developed resume and job description matching workflows.
-- Worked with semantic search, embeddings and FAISS.
-- Explored LLM integration and candidate ranking.
-- Contributed to AI pipeline testing and performance improvement.
+<h3>📄 Unfold</h3>
 
-### AI/ML Intern — SUPRATECH AI Innovation & Software Solution
+<b>Intelligent Document Processing Platform</b>
 
-**March 2026 – April 2026**
+An AI-powered platform transforming unstructured documents into structured and validated information.
 
-- Developed machine learning models using Python and Scikit-learn.
-- Performed data cleaning and exploratory data analysis.
-- Worked on feature preparation and model evaluation.
-- Contributed to machine learning performance improvement.
+<ul>
+<li>OCR and computer vision preprocessing</li>
+<li>Layout-aware table extraction</li>
+<li>Structured information extraction</li>
+<li>Human-in-the-loop review</li>
+<li>50-document synthetic benchmark</li>
+</ul>
+
+<code>Python</code> <code>OpenCV</code> <code>OCR</code>
+<code>FastAPI</code> <code>React</code>
+
+<br/><br/>
+
+<a href="https://github.com/sapnarathore0810/Unfold">
+<img src="https://img.shields.io/badge/View%20Project-142B24?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🔍 SearchX</h3>
+
+<b>Enterprise RAG System</b>
+
+An intelligent document question-answering platform powered by advanced information retrieval and LLMs.
+
+<ul>
+<li>Hybrid semantic and BM25 retrieval</li>
+<li>Reciprocal Rank Fusion</li>
+<li>Cross-encoder reranking</li>
+<li>Contextual LLM responses</li>
+<li>Page-level source citations</li>
+</ul>
+
+<code>Python</code> <code>RAG</code> <code>LLMs</code>
+<code>ChromaDB</code> <code>Groq</code>
+
+<br/><br/>
+
+<a href="https://github.com/sapnarathore0810/SearchX">
+<img src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<h3>🏙️ CivicEcho</h3>
+
+<b>Public Service Intelligence Platform</b>
+
+A predictive intelligence platform applying supervised machine learning to public service complaints.
+
+<ul>
+<li>Complaint resolution time prediction</li>
+<li>Delay probability estimation</li>
+<li>Recurrence risk prediction</li>
+<li>Regression and classification</li>
+<li>Predictive analytics</li>
+</ul>
+
+<code>Python</code> <code>Machine Learning</code>
+<code>Regression</code> <code>Data Science</code>
+
+<br/><br/>
+
+<a href="https://github.com/sapnarathore0810/CivicEcho">
+<img src="https://img.shields.io/badge/View%20Project-0891B2?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>⚡ NexML</h3>
+
+<b>Automated Machine Learning Platform</b>
+
+An end-to-end AutoML application for simplifying machine learning workflows.
+
+<ul>
+<li>Automated data preprocessing</li>
+<li>Feature engineering</li>
+<li>Model training and comparison</li>
+<li>Hyperparameter tuning</li>
+<li>Predictions and model downloads</li>
+</ul>
+
+<code>Python</code> <code>Scikit-learn</code>
+<code>AutoML</code> <code>Streamlit</code>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<h3>🌱 EcoWear</h3>
+
+<b>AI-Powered Sustainable Fashion</b>
+
+An intelligent circular fashion platform promoting sustainable clothing practices.
+
+<ul>
+<li>AI-powered clothing detection</li>
+<li>Personalised digital wardrobe</li>
+<li>Outfit recommendations</li>
+<li>Clothing exchange and donation</li>
+<li>Sustainability tracking</li>
+</ul>
+
+<code>Python</code> <code>YOLO</code>
+<code>OpenCV</code> <code>Computer Vision</code>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>👥 AI Recruiter Screening</h3>
+
+<b>Intelligent Candidate Matching</b>
+
+An AI-powered recruitment project worked on during my internship at Trigyn Technologies.
+
+<ul>
+<li>Resume and job description matching</li>
+<li>Semantic search</li>
+<li>Embedding-based retrieval</li>
+<li>Candidate ranking</li>
+<li>AI pipeline testing</li>
+</ul>
+
+<code>Python</code> <code>FAISS</code>
+<code>Embeddings</code> <code>LLMs</code>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<h3>🏥 Medical Diagnosis System</h3>
+
+<b>Machine Learning for Healthcare</b>
+
+An educational machine learning application exploring disease risk prediction.
+
+<ul>
+<li>Diabetes risk prediction</li>
+<li>Blood pressure prediction</li>
+<li>Lung disease prediction</li>
+<li>Model evaluation</li>
+</ul>
+
+<code>Python</code> <code>Machine Learning</code>
+<code>Scikit-learn</code> <code>Streamlit</code>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>💙 AutiGuide</h3>
+
+<b>Personalised Autism Support System</b>
+
+An intelligent recommendation platform supporting personalised activities and progress tracking.
+
+<ul>
+<li>Activity recommendations</li>
+<li>Behavioural data analysis</li>
+<li>Progress tracking</li>
+<li>Visual analytics</li>
+</ul>
+
+<code>Python</code> <code>Machine Learning</code>
+<code>Recommendations</code> <code>Data Science</code>
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-## 🌱 Currently Learning & Exploring
+## 🛠️ Tech Stack
 
-- Advanced Deep Learning and PyTorch
-- Natural Language Processing
-- Large Language Models
-- AI Agents and Agentic Workflows
+<div align="center">
+
+### Programming & Development
+
+<img src="https://skillicons.dev/icons?i=python,javascript,html,css,git,github,vscode&perline=7"/>
+
+### AI, ML & Computer Vision
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&perline=7"/>
+
+### Frameworks & Databases
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,react,mysql,postgres,sqlite&perline=7"/>
+
+### Generative AI & Data Science
+
+<img src="https://img.shields.io/badge/LLMs-1E293B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/FAISS-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ChromaDB-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Tesseract%20OCR-334155?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter"/>
+
+</div>
+
+---
+
+## 💼 Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AI Intern
+**Trigyn Technologies**
+
+August 2026 – October 2026
+
+- AI-powered recruiter screening
+- Semantic resume matching
+- Embeddings and FAISS
+- LLM integration exploration
+- AI pipeline testing
+
+</td>
+<td width="50%" valign="top">
+
+### AI/ML Intern
+**SUPRATECH AI Innovation & Software Solution**
+
+March 2026 – April 2026
+
+- Machine learning development
+- Data preprocessing
+- Exploratory data analysis
+- Model training and evaluation
+- Python and Scikit-learn
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🌱 Currently Exploring
+
+- Agentic AI and Multi-Agent Systems
+- Large Language Models and RAG
+- Advanced Computer Vision
 - Intelligent Automation
-- LLM and AI System Evaluation
-- MLOps and Model Deployment
-- Scalable AI Application Architecture
+- AI System Evaluation
+- MLOps and Deployment
 
 ---
 
@@ -284,7 +355,7 @@ A recommendation platform designed to support personalised activity suggestions 
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sapnarathore0810&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<br/>
+<br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=sapnarathore0810&theme=tokyonight&hide_border=true"/>
 
@@ -302,22 +373,26 @@ A recommendation platform designed to support personalised activity suggestions 
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in conversations about Artificial Intelligence, Machine Learning, Data Science, innovative projects and opportunities to learn and collaborate.
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sapna%20Rathore-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sapna-rathore)
+### From Data to Intelligence. From Ideas to Impact.
 
-[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sapnarathore47226@gmail.com)
+Always learning, experimenting and building.
 
 <br/>
 
-### ✨ Building intelligent solutions, one model and one commit at a time.
+<a href="https://www.linkedin.com/in/sapna-rathore">
+<img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-**Thanks for visiting my profile!**
+<a href="mailto:sapnarathore47226@gmail.com">
+<img src="https://img.shields.io/badge/Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+<br/><br/>
+
+⭐ Check out my pinned repositories — thanks for stopping by!
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:312E81,75:2563EB,100:06B6D4&height=120&section=footer"/>
 
 </div>
