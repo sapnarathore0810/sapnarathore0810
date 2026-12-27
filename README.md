@@ -35,7 +35,7 @@ My interests span **Machine Learning, Generative AI, Computer Vision, NLP and Ag
 
 🎓 B.E. Artificial Intelligence & Data Science (2023–2027)  
 🏫 Terna Engineering College  
-📊 CGPA: **9.78**  
+📊 CGPA: **9.6**  
 📍 Navi Mumbai, India  
 💼 Former AI Intern at Trigyn Technologies  
 🤖 Former AI/ML Intern at SUPRATECH AI Innovation & Software Solution  
